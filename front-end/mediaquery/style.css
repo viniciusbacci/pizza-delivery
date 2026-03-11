@@ -1,0 +1,81 @@
+@media (min-width: 768px){
+
+body{
+font-family: Arial;
+margin:0;
+background:#f5f5f5;
+}
+
+header img{
+width:100%;
+height: 250px;;
+display:block;
+object-fit:cover;
+}
+
+.pizza{
+    display: grid;
+    grid-template-columns: 1fr 150px;
+    gap: 20px;
+    align-items: center;
+    
+}
+.pizza-info{
+display: flex;
+flex-direction: column; 
+align-items: flex-start;
+gap: 8px;
+}
+.pizza-img{
+    display:none
+    
+}
+
+
+@media (min-width:1024px){
+
+header img{
+height:350px;
+object-fit: cover;
+}
+.pizza-img{
+display:block;
+
+}
+.pizza{
+display:grid;
+
+grid-template-columns: 1fr 120px 1fr;
+
+grid-template-areas:
+"titulo img desc"
+"preco img botao";
+
+align-items:center;
+gap:20px;
+}
+.pizza-titulo{
+grid-area: titulo;
+}
+
+.pizza-desc{
+grid-area: desc;
+}
+
+.pizza-img{
+grid-area: img;
+width:110px;
+border-radius:10px;
+justify-self:center;
+}
+
+.pizza-preco{
+grid-area: preco;
+}
+
+.pizza-btn{
+grid-area: botao;
+}
+
+}
+

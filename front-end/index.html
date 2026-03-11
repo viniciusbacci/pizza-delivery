@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projeto-delivery</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="mediaquery/style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <img src="images/pizza-header.png" alt="Pizzaria">
+    </header>
+
+    <main>
+
+        <section class="menu">
+
+            <h2>Cardápio</h2>
+
+            <div class="pizza">
+
+                <h3>Calabresa 🍕</h3>
+                <img src="images/calabresa.png" class="pizza-img">
+            
+                <p>Molho, mussarela e calabresa</p>
+
+                <span>R$ 35,00</span>
+
+                <button>Adicionar</button>
+                
+
+            </div>
+
+            <div class="pizza">
+
+                <h3>Frango com Catupiry 🍕</h3>
+                <img src="images/frango.png" class="pizza-img" alt="">
+
+                <p>Molho, frango desfiado e catupiry</p>
+
+                <span>R$ 40,00</span>
+
+                <button>Adicionar</button>
+
+            </div>
+
+            <div class="pizza">
+
+                <h3>Portuguesa 🍕</h3>
+
+                <p>Presunto, ovo, cebola e mussarela</p>
+                <img src="images/portuguesa.png" class="pizza-img" alt="">
+
+                <span>R$ 45,00</span>
+
+                <button>Adicionar</button>
+
+            </div>
+
+        </section>
+
+        <section class="cart">
+
+            <h2>🛒 Carrinho</h2>
+
+            <ul id="cart-items">
+
+            </ul>
+
+            <p>Total: <span id="total">0</span></p>
+            <button id="clear-cart">Limpar carrinho</button>
+            <h2>✅ Finalizar Pedido</h2>
+
+            <form id="order-form">
+
+                <input type="text" id="name" placeholder="Seu nome" required>
+
+                <input type="tel" id="phone" placeholder="Telefone" required>
+
+                <input type="text" id="address" placeholder="Endereço" required>
+
+                <select id="payment">
+                    <option value="">Forma de pagamento</option>
+                    <option>Dinheiro</option>
+                    <option>Cartão</option>
+                    <option>Pix</option>
+                </select>
+
+                <textarea id="obs" placeholder="Observações"></textarea>
+
+                <button type="submit">Enviar Pedido</button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
