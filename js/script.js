@@ -107,7 +107,7 @@ items: cart,
 total: total
 
 }
-fetch("http://localhost:3000/pedido",{
+fetch("https://pizza-delivery-g4ak.onrender.com/pedido",{
 
 method:"POST",
 
@@ -142,7 +142,7 @@ alert("Erro ao enviar pedido")
 
 })
 function limparPedidos() {
-    fetch("http://localhost:3000/limpar-pedidos", {
+    fetch("https://pizza-delivery-g4ak.onrender.com/limpar-pedidos", {
         method: "DELETE"
     }) 
     .then(res => res.json())
