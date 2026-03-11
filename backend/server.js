@@ -8,12 +8,12 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// servir arquivos do front-end
+/*servir arquivos do front-end
 app.use(express.static(path.join(__dirname, "../front-end")));
 
 app.get("/", (req, res) => {
   res.sendFile(path.join(__dirname, "../front-end/index.html"));
-});
+});*/
 
 // teste
 app.get("/teste", (req, res) => {
